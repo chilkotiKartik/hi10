@@ -1,66 +1,50 @@
-# 🚀 Hi10 – The Next-Gen Web Experience Platform
+<div align="center">
 
-**Hi10** is a modern, intuitive, and visually appealing full-stack web platform built to showcase creativity, interactivity, and real-time content. It aims to deliver immersive digital experiences with smooth UI/UX, fast performance, and modular architecture.
+# 🧠 Em-Sphere (`hi10`) — Where Emotions Meet Learning
 
-🌐 **Live Site:** [https://hi10.vercel.app](https://hi10.vercel.app)
+**Career-specific, mood-responsive AI-powered learning, mentorship, and career-simulation platform.**
 
----
+[![Live Demo](https://img.shields.io/badge/Live_Site-hi10.vercel.app-6366F1?style=flat-square&logo=vercel&logoColor=white)](https://hi10.vercel.app)
+[![Next.js](https://img.shields.io/badge/Next.js-15-000000?style=flat-square&logo=nextdotjs&logoColor=white)](https://nextjs.org/)
+[![React](https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react&logoColor=black)](https://react.dev/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![License](https://img.shields.io/badge/License-MIT-22C55E?style=flat-square)](LICENSE)
 
-## 🚧 Status: Currently in Active Development
-
-> 🎯 This project is actively being worked on. Features are being added and the design is evolving daily. You’re welcome to explore the live demo, report bugs, or suggest enhancements!
-
----
-
-## 🌟 Key Goals (Planned / In Progress)
-
-- 🎨 Beautiful responsive design with modern animations
-- 🧠 Smart content components with modular layout
-- 💡 Real-time updates (via API/WebSocket)
-- 🌙 Dark mode toggle
-- 🧩 Component-based architecture (React)
-- ⚙️ Admin/editor dashboard (Coming Soon)
-- 🌍 SEO-ready structure for public launch
+</div>
 
 ---
 
-## 🖥️ Tech Stack
+## 📌 Overview
 
-**Frontend:**
-- React.js + Vite
-- Tailwind CSS
-- Framer Motion
-- React Router
+**Em-Sphere** adapts learning pathways to both a student's **career goals** and **emotional state**. Built with Next.js App Router, it brings together mood detection, voice interaction, AI mentorship, skill tracking, resume building, and startup incubation tools in a single workspace.
 
-**Backend (planned or partial):**
-- Node.js + Express
-- MongoDB
-- JWT-based authentication
+## ✨ Platform Modules
 
-**Deployment:**
-- Frontend: [Vercel](https://vercel.com)
-- Backend: (Planned via Render or Railway)
+| Route | Module | Highlights |
+|---|---|---|
+| `/dashboard` | **Learner Hub** | Personalized learning path, achievement system, and analytics |
+| `/career-simulator` | **Career Simulator** | Interactive role & career-path exploration |
+| `/mentors` | **AI Mentorship** | Mentor matching algorithm, personality customizer, skill visualization & voice |
+| `/missions` & `/skills` | **Missions & Skills** | Gamified skill trees and interactive learning games |
+| `/resume-builder` | **Resume Builder** | Guided student resume creation |
+| `/incubation` & `/teams` | **Incubation & Teams** | Teammate finder and project incubation |
+| `/journal` & `/time-capsule` | **Reflection** | Guided student journal and future time-capsule notes |
 
----
+## 🛠️ Core Capabilities
 
-## 📁 Folder Overview
+- **Emotion & Mood Adaptation:** `EmotionProvider`, `EmotionModeSwitcher`, and `MoodDetector`.
+- **Voice & AI Guidance:** `AIChatbot`, `ChatbotAssistant`, `ThemeChatbot`, `VoiceGuide`, and `VoiceInteraction`.
+- **Multi-Language & Theme Support:** `LanguageProvider`, `LanguageSwitcher`, and dark/light `ThemeProvider`.
+
+## 🚀 Getting Started
 
 ```bash
-hi10/
-├── client/           # React frontend
-│   ├── src/
-│   │   ├── components/
-│   │   ├── pages/
-│   │   ├── App.jsx
-│   │   └── main.jsx
-│   └── index.html
-│
-├── server/ (optional, planned)
-│   └── index.js
-├── public/
-├── .env
-└── README.md
-**Deployment:**  📦 Installation (Local Setup)
+pnpm install        # or npm install
+pnpm dev            # http://localhost:3000
+```
 
+Production build:
 
-© 2025 Kartik Chilkoti. All rights reserved.
+```bash
+pnpm build && pnpm start
+```
